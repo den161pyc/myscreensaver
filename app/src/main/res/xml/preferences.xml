@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory android:title="Внешний вид">
+        <ListPreference
+            android:key="pref_bg_color"
+            android:title="Цвет фона"
+            android:defaultValue="black"
+            android:entries="@array/bg_names"
+            android:entryValues="@array/bg_values" />
+
+        <ListPreference
+            android:key="pref_font_type"
+            android:title="Шрифт"
+            android:defaultValue="sans"
+            android:entries="@array/font_names"
+            android:entryValues="@array/font_values" />
+
+        <Preference
+            android:key="pref_pick_font_file"
+            android:title="Выбрать файл шрифта..."
+            app:dependency="pref_font_type" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="Компоновка">
+        <ListPreference
+            android:key="pref_second_widget"
+            android:title="Вторая панель"
+            android:defaultValue="none"
+            android:entries="@array/widget_names"
+            android:entryValues="@array/widget_values" />
+
+        <ListPreference
+            android:key="pref_calendar_highlight"
+            android:title="Цвет выделения даты"
+            android:summary="Цвет кружка в календаре"
+            android:defaultValue="#00FFFF"
+            android:entries="@array/highlight_names"
+            android:entryValues="@array/highlight_values" />
+
+        <SwitchPreferenceCompat
+            android:key="pref_auto_dim"
+            android:title="Ночной режим"
+            android:summary="Затемнять экран в темноте"
+            android:defaultValue="true" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="Настройки Погоды (Yandex)">
+
+        <EditTextPreference
+            android:key="pref_weather_apikey"
+            android:title="API Ключ Яндекс.Погоды"
+            android:summary="Вставьте ключ из кабинета разработчика"
+            android:dialogTitle="Введите X-Yandex-API-Key" />
+
+        <SwitchPreferenceCompat
+            android:key="pref_weather_auto_location"
+            android:title="Определять местоположение автоматически"
+            android:summary="Использовать GPS/Wi-Fi для поиска координат"
+            android:defaultValue="false" />
+
+        <EditTextPreference
+            android:key="pref_weather_lat"
+            android:title="Широта (Latitude)"
+            android:defaultValue="55.75"
+            android:inputType="numberDecimal|numberSigned"
+            app:dependency="pref_weather_auto_location"
+            app:disableDependentsState="true"/>
+        <EditTextPreference
+
+            android:key="pref_weather_lon"
+            android:title="Долгота (Longitude)"
+            android:defaultValue="37.61"
+            android:inputType="numberDecimal|numberSigned"
+            app:dependency="pref_weather_auto_location"
+            app:disableDependentsState="true"/>
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

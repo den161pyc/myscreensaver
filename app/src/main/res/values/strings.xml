@@ -1,0 +1,51 @@
+<resources>
+    <string name="app_name">My Clock Screensaver</string>
+
+    <string-array name="bg_names">
+        <item>Черный (OLED)</item>
+        <item>Темно-синий</item>
+        <item>Темно-серый</item>
+    </string-array>
+    <string-array name="bg_values">
+        <item>black</item>
+        <item>blue</item>
+        <item>gray</item>
+    </string-array>
+
+    <string-array name="font_names">
+        <item>Обычный (System)</item>
+        <item>С засечками (Serif)</item>
+        <item>Жирный (Bold)</item>
+        <item>Файл с телефона...</item>
+    </string-array>
+    <string-array name="font_values">
+        <item>sans</item>
+        <item>serif</item>
+        <item>bold</item>
+        <item>custom_uri</item>
+    </string-array>
+
+    <string-array name="widget_names">
+        <item>Только часы</item>
+        <item>Часы + Дата</item>
+        <item>Часы + Календарь</item>
+        <item>Часы + Яндекс.Погода</item>
+    </string-array>
+    <string-array name="widget_values">
+        <item>none</item>
+        <item>date</item>
+        <item>calendar</item>
+        <item>weather</item>
+    </string-array>
+
+    <string-array name="highlight_names">
+        <item>Бирюзовый (Cyan)</item>
+        <item>Красный (Red)</item>
+        <item>Зеленый (Green)</item>
+        <item>Оранжевый (Orange)</item>
+        <item>Фиолетовый (Purple)</item>
+        <item>Белый (White)</item>
+    </string-array>
+    <string-array name="highlight_values">
+        <item>#00FFFF</item> <item>#FF5252</item> <item>#69F0AE</item> <item>#FFAB40</item> <item>#E040FB</item> <item>#FFFFFF</item> </string-array>
+</resources>
